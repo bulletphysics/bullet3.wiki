@@ -3,7 +3,7 @@
 ## Building
 ### Windows
 1. Run build3/vs2010.bat
-2. Open build3/vs2010/0MySolution.sln
+2. Open build3/vs2010/0_Bullet3Solution.sln
 
 ### Mac OSX
 1. Run on build3/xcode.command
